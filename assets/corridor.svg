@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#101828"/>
+      <stop offset="1" stop-color="#0c111a"/>
+    </linearGradient>
+    <linearGradient id="glowG" x1="0" x2="1">
+      <stop offset="0" stop-color="#1fbf59" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0ea74b" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="glowR" x1="0" x2="1">
+      <stop offset="0" stop-color="#e14343" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f05a5a" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0c111a"/>
+  <path d="M0,420 L800,420 800,500 0,500 Z" fill="url(#floor)"/>
+  <rect x="80" y="120" width="260" height="220" rx="16" fill="#0f1a30" stroke="#25406a"/>
+  <rect x="90" y="130" width="240" height="60" rx="10" fill="url(#glowG)"/>
+  <text x="210" y="168" font-size="26" text-anchor="middle" fill="#03180c" font-family="Inter,Arial" font-weight="800">Зелёный</text>
+  <circle cx="145" cy="265" r="12" fill="#1fbf59"/><text x="170" y="270" fill="#bfead0" font-family="Inter,Arial" font-size="16">Без декларации</text>
+  <circle cx="145" cy="295" r="12" fill="#1fbf59"/><text x="170" y="300" fill="#bfead0" font-family="Inter,Arial" font-size="16">В лимитах</text>
+  <rect x="460" y="120" width="260" height="220" rx="16" fill="#1a0f11" stroke="#5a2424"/>
+  <rect x="470" y="130" width="240" height="60" rx="10" fill="url(#glowR)"/>
+  <text x="590" y="168" font-size="26" text-anchor="middle" fill="#2b0707" font-family="Inter,Arial" font-weight="800">Красный</text>
+  <circle cx="515" cy="265" r="12" fill="#e14343"/><text x="540" y="270" fill="#ffd3d3" font-family="Inter,Arial" font-size="16">Нужно декларировать</text>
+  <circle cx="515" cy="295" r="12" fill="#e14343"/><text x="540" y="300" fill="#ffd3d3" font-family="Inter,Arial" font-size="16">Есть ограничения</text>
+</svg>
